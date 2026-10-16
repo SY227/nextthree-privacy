@@ -2,27 +2,33 @@
 
 **Last updated:** October 15, 2026
 
-NextThree (“NextThree,” “we,” “us”) is a local-first productivity app developed by FoxForge Studio. It helps you turn one task into three smaller actions, save your progress, return to unfinished work, optionally use Google Gemini for AI-generated plans and revisions, or use a simple on-device starter without AI.
+NextThree (“NextThree,” “we,” “us”) is a local-first productivity app developed by FoxForge Studio. It helps you turn one task into three smaller actions, save your progress, return to unfinished work, optionally use Google Gemini to create or adjust steps, or use a simple on-device starter without AI.
 
-This Privacy Policy explains what information NextThree processes, where it is stored, when information is sent to third parties, and what choices you have.
+The current release of NextThree is free to use.
+
+This Privacy Policy explains what information NextThree processes, where it is stored, when information may be sent to third parties, and the choices available to you.
 
 ---
 
-## Summary
+# Summary
 
-- NextThree does not require a NextThree account or login.
-- Your task sessions, actions, progress, timers, settings, drafts, and free-plan balance are stored locally on your device.
-- You can delete individual saved task sessions from Recent.
+- NextThree does not require an account or login.
+- The current release is free to use.
+- The current release has no active in-app purchase, subscription, paywall, or usage limit.
+- Your saved tasks, actions, progress, edits, timers, drafts, and preferences are stored locally on your device.
+- You can review and delete individual saved sessions in Recent.
 - Google AI is optional.
-- Before an AI request is made, NextThree asks for permission to send your task and relevant progress to Google Gemini through Firebase AI Logic.
+- NextThree asks for permission before sending your task and relevant progress to Google Gemini through Firebase AI Logic.
 - You can withdraw AI permission in Settings.
-- Withdrawing AI permission stops future NextThree AI requests until you agree again. It cannot recall information already transmitted.
-- NextThree also provides an on-device starter that does not send your task to Gemini.
-- NextThree uses Firebase App Check with Apple App Attest or DeviceCheck to help protect AI requests.
-- NextThree offers an optional one-time Unlimited purchase through Apple StoreKit. It is not a subscription.
-- NextThree does not use advertising or cross-app advertising tracking.
-- The current release does not include a third-party analytics or crash-reporting SDK.
-- NextThree does not operate a developer-hosted user database containing your saved task history.
+- Withdrawing permission stops future NextThree AI requests until you grant permission again.
+- Information already sent to Google cannot be recalled by turning AI off.
+- A simple on-device starter is available without sending your task to Gemini.
+- NextThree uses Firebase App Check with Apple App Attest or DeviceCheck to help protect Firebase-connected AI requests.
+- NextThree does not use advertising.
+- NextThree does not perform cross-app advertising tracking.
+- The current release does not include Firebase Analytics, Firebase Crashlytics, or another third-party analytics/crash-reporting SDK.
+- NextThree does not use CloudKit to sync your task history.
+- NextThree does not operate a developer-hosted database containing your saved task sessions.
 
 ---
 
@@ -30,353 +36,386 @@ This Privacy Policy explains what information NextThree processes, where it is s
 
 ## 1) Task draft
 
-Text you enter on the Home screen may be stored locally as an unfinished draft so it can remain available if you leave and return to the app.
+Text you enter on the Home screen may be stored locally as an unfinished draft.
+
+This allows the draft to remain available if you leave the screen or return to the app later.
 
 The draft is stored using Apple's local application preferences.
 
-Submitting a draft to Google Gemini occurs only when you request an AI plan and AI permission has been granted.
+Saving a draft locally does not itself send the text to Google Gemini.
 
 ---
 
 ## 2) Saved task sessions
 
-When a plan is successfully created or you choose an on-device starter, NextThree saves the task session locally.
+When a plan is successfully created, or when you choose the on-device starter, NextThree stores the task session locally.
 
-A saved session may include:
+A saved session may contain information such as:
 
-- the original task text;
-- whether you selected a smaller or “tiny” plan;
-- generated or local starter actions;
+- the task text you entered;
+- whether you selected a smaller or tiny plan;
+- generated actions;
+- locally generated starter actions;
 - action titles;
 - action hints;
-- estimated action duration;
+- estimated action durations;
 - completion criteria;
-- whether an action is pending, completed, or skipped;
+- whether actions are pending, completed, or skipped;
 - completion dates;
-- previous versions of edited or revised actions;
-- plan source, such as Gemini or the on-device starter;
+- previous versions of edited or AI-revised actions;
+- whether a batch came from Gemini or the local starter;
 - session status;
 - creation and update dates;
-- task/session identifiers;
-- focus state;
-- locally stored timer state; and
-- information needed to resume the task.
+- locally generated session and action identifiers;
+- the currently focused action; and
+- timer state.
 
-Saved task sessions are stored in NextThree's private local application storage.
+Saved sessions are stored in NextThree's private local Application Support storage.
 
 ---
 
-## 3) Progress and completion history
+## 3) Progress history
 
-NextThree stores your progress so that you can pause and continue later.
+NextThree stores progress locally so you can pause a task and return later.
 
 Progress may include:
 
 - completed actions;
 - skipped actions;
 - unfinished actions;
-- action completion timestamps;
-- current action;
-- focused action;
-- paused or active state;
-- finished-task status; and
-- changes you manually made to actions.
+- completion timestamps;
+- the currently focused action;
+- whether a task is active, paused, or finished;
+- manual edits; and
+- previous versions of revised actions.
 
 An action is considered completed only when you mark it completed.
 
-Starting or finishing a timer does not itself mark an action completed.
+Opening an action, starting a timer, or allowing a timer to expire does not automatically mark the action completed.
 
 ---
 
 ## 4) Local timer information
 
-When you use an action timer, NextThree may save information such as:
+If you use an action timer, NextThree may store locally:
 
 - the applicable action identifier;
 - time remaining;
-- whether the timer is currently running; and
-- the time at which a running timer started.
+- whether the timer is running; and
+- the time at which the running timer started.
 
-This information remains part of the locally saved task session.
-
----
-
-## 5) Free-plan usage
-
-NextThree currently provides a limited number of free AI task plans before the optional Unlimited purchase is required for additional new AI plans.
-
-The current release begins with **10 free task plans**.
-
-NextThree stores locally:
-
-- the number of free plans remaining; and
-- identifiers needed to prevent the same successfully saved session from being charged more than once.
-
-A free task is charged only after a valid plan is successfully saved.
-
-Failed, cancelled, clarification-only, or unsaved requests do not intentionally consume a free plan.
-
-The on-device starter does not consume a free AI task.
+Timer information is stored as part of the local task session.
 
 ---
 
-## 6) Preferences
+## 5) Local preferences
 
-NextThree stores local preferences including:
+NextThree stores local preferences such as:
 
 - appearance preference;
-- haptic-feedback preference; and
-- AI-permission status.
+- haptic-feedback preference;
+- AI-permission status; and
+- the current unfinished task draft.
 
 These settings are stored on your device.
 
 ---
 
+## 6) Legacy compatibility information
+
+Earlier NextThree builds used local access and trial-related fields.
+
+The current release is free and does not use these legacy values to restrict access.
+
+For compatibility with existing saved session files, legacy fields may remain in locally stored data from an earlier version.
+
+These fields are not used by the current release to create a paywall or limit how many tasks you can create.
+
+---
+
+# Free access
+
+## 7) No active purchase or subscription system
+
+The current NextThree release is free to use.
+
+The current app does not create an active:
+
+- StoreKit purchase flow;
+- product lookup;
+- transaction observer;
+- paid entitlement;
+- subscription;
+- paywall; or
+- lifetime task limit.
+
+Previous local compatibility fields may remain in existing saved files, but they do not restrict current access.
+
+---
+
 # Google AI
 
-## 7) Explicit AI permission
+## 8) Google AI is optional
 
-Google AI is optional.
+You can use NextThree's simple on-device starter without sending your task to Google Gemini.
 
-Before NextThree sends a task to Google Gemini, the app checks whether you have granted AI permission.
+Google AI is used only for features that request AI-generated or AI-revised steps.
+
+---
+
+## 9) Explicit AI permission
+
+Before NextThree sends task information to Google Gemini, the app checks whether AI permission has been granted.
 
 If permission has not been granted, NextThree presents a disclosure explaining that your task and relevant progress will be sent to Google's Gemini service through Firebase AI Logic.
 
-An AI request is not made merely because this disclosure is displayed.
+Displaying the disclosure does not itself send your task to Gemini.
 
-The request proceeds only after you choose to continue with AI.
+An AI request proceeds only after you grant permission.
+
+You can also enable or withdraw AI permission in Settings.
 
 ---
 
-## 8) Withdrawing AI permission
+## 10) Withdrawing AI permission
 
 You can withdraw AI permission in Settings.
 
-Withdrawing permission prevents future NextThree AI requests until you grant permission again.
+Withdrawing permission:
 
-Your locally saved sessions remain available after AI permission is withdrawn.
+- stops future NextThree AI requests until permission is granted again;
+- does not delete your locally saved sessions; and
+- does not recall information already transmitted to Google.
 
-Withdrawing permission does not retract or delete information that was already transmitted to Google during an earlier AI request.
+If permission has been withdrawn, NextThree requires permission again before a future AI-generation request.
 
 ---
 
-## 9) Initial AI task generation
+## 11) Initial AI plan generation
 
 When you request AI-generated steps, NextThree may send Google Gemini information including:
 
-- your task text;
-- whether you requested a smaller/tiny plan;
+- the task text you entered;
+- whether you requested a smaller or tiny plan;
 - relevant completed actions;
 - relevant skipped actions;
 - relevant unfinished actions;
-- clarification information, if applicable; and
-- instructions necessary to generate the next three actions.
+- a clarification answer, when applicable; and
+- instructions necessary to produce the requested three-step plan.
 
 For a new task, the progress lists normally begin empty.
 
-Gemini returns a structured response that may contain:
+The task text accepted by the current app is limited before submission.
+
+---
+
+## 12) Information returned by Gemini
+
+Gemini may return:
 
 - three proposed actions;
 - action titles;
-- hints;
+- practical hints;
 - estimated durations;
 - completion criteria;
-- a clarification question; or
-- a suggestion that no additional plan is needed.
+- one clarification question; or
+- an indication that no additional steps are necessary.
 
-NextThree validates AI output before saving a plan.
+NextThree validates AI responses before accepting them as a plan.
 
----
+AI output may still be incorrect or unsuitable for your situation.
 
-## 10) Clarification answers
-
-Sometimes Gemini may return one clarification question before producing a plan.
-
-If you choose to answer it, the clarification text you enter is added to the task context and may be sent to Gemini in the next request.
-
-A clarification answer is limited by the app before submission.
-
-The clarification step by itself does not intentionally consume a free task plan.
+You decide whether to use, edit, skip, or complete a suggested action.
 
 ---
 
-## 11) Continuing a task with another three actions
+## 13) Clarification answers
 
-After resolving a set of three actions, you may request another three.
+Gemini may occasionally request one clarification before producing a plan.
 
-For this request, NextThree may send relevant saved progress including:
+If you choose to answer, the clarification you provide becomes part of the AI request context and is sent to Gemini when the request is submitted.
+
+The current app limits clarification text before submission.
+
+---
+
+## 14) Requesting another three actions
+
+After resolving the current set of actions, you may request another three.
+
+NextThree may then send relevant task context to Gemini, including:
 
 - the original task;
 - completed action titles;
 - skipped action titles;
 - unfinished action titles; and
-- other context necessary to generate the continuation.
+- information needed to continue the task.
 
-This allows Gemini to avoid treating unfinished or skipped work as completed work.
+Completed, skipped, and unfinished actions are kept distinct.
+
+The model is instructed not to treat skipped or unfinished actions as completed work.
 
 ---
 
-## 12) Making an action smaller or changing its approach
+## 15) Making an action smaller or changing its approach
 
-If you ask NextThree to make a current action smaller or suggest a different approach, a new AI request may be made.
+You may ask NextThree to make a current action smaller or propose a different approach.
 
-That request can include:
+If AI permission is enabled, this creates a new Gemini request.
+
+The request may contain:
 
 - the original task;
-- relevant completed, skipped, and unfinished progress;
-- the current three action drafts;
-- the action you selected;
+- relevant completed actions;
+- relevant skipped actions;
+- relevant unfinished actions;
+- the current three actions;
+- the action selected for revision;
 - which other actions must remain unchanged; and
 - whether you requested less time or a different approach.
 
-The AI-generated revision is previewed before it replaces the locally saved action.
+The resulting revision is previewed before it replaces the saved action.
 
-NextThree validates that unrelated actions were not changed before applying the revision.
+NextThree validates that unrelated actions remain unchanged.
 
 ---
 
-## 13) AI output and saved data
+## 16) Manual editing
 
-AI-generated steps that you accept become part of your locally saved task session.
+You can manually edit eligible actions without sending that manual edit to Gemini merely because you edited it.
 
-NextThree does not operate its own remote database for storing your task-session history.
+A manual edit may be stored locally as part of the task session.
 
-Information already transmitted to Google may be processed or retained under Google's applicable service terms even if you later delete the local session.
+Previous versions of an edited action may also remain in the local session history.
 
 ---
 
 # On-device starter
 
-## 14) Local starter
+## 17) Local starter
 
-NextThree provides a simple starter plan that can be generated entirely on the device.
+NextThree provides a simple starter plan generated entirely on your device.
 
-Using the on-device starter:
+Using the local starter:
 
 - does not send the task to Gemini;
 - does not require Google AI;
-- does not use a free AI task plan; and
-- saves the resulting starter session locally.
-
-If a session originated from the on-device starter, AI revision features may remain unavailable unless you later start an AI-enabled task with appropriate access.
+- does not require an account;
+- does not require payment; and
+- saves the resulting task session locally.
 
 ---
 
-# Google, Firebase AI Logic, and retention
+# Firebase AI Logic and Google Gemini
 
-## 15) Firebase AI Logic
+## 18) Firebase AI Logic
 
 NextThree uses Firebase AI Logic to access Google's Gemini Developer API for optional AI features.
 
-The current release is configured to use a Gemini model for generating or revising task plans.
+The current release uses a configured Gemini model to generate or revise task steps.
 
-Firebase currently states that Firebase AI Logic itself does not store customer model input and output data.
+Firebase states that Firebase AI Logic itself does not store customer input and output sent to and received from the selected generative-AI provider.
 
-However, the selected Gemini provider's own processing and retention rules still apply.
+The Gemini provider's own data-use and retention rules still apply.
 
-Google's service behavior can also depend on project configuration, billing tier, monitoring, logging, or other settings controlled outside the app.
+Google information:
 
-For that reason, NextThree does not claim that all AI requests have one fixed provider-side retention period.
+https://firebase.google.com/support/privacy
 
-If Google or Firebase logging or monitoring is enabled for the developer project, prompts, responses, request metadata, or related service information may be processed or retained according to Google's applicable settings and terms.
+https://ai.google.dev/gemini-api/docs/zdr
 
-NextThree does not itself use your task text to train a separate FoxForge Studio AI model.
+https://ai.google.dev/gemini-api/docs/logs-policy
 
 ---
 
-## 16) Information you should avoid sending
+## 19) Gemini data use and retention
 
-AI requests can contain the task text you write and relevant progress associated with that task.
+Google's handling of Gemini API requests can depend on the developer project's service tier and configuration.
 
-Do not enter passwords, complete payment-card numbers, authentication secrets, or other information that you do not want transmitted to the AI service.
+Google currently distinguishes between free and paid Gemini Developer API services.
 
-AI suggestions may be incorrect or inappropriate for your situation.
+Under Google's current documentation:
 
-You remain responsible for deciding whether to use, edit, skip, or complete an AI-generated action.
+- data-use rules can differ between free and paid services;
+- paid-service prompts and responses are not used to improve Google's products under the applicable paid-service terms;
+- limited retention may still occur for security or abuse-monitoring purposes;
+- project logging, where enabled, is separate from ordinary abuse-monitoring retention;
+- logging retention can be configured for supported billing-enabled projects; and
+- information deliberately placed into saved datasets or other optional storage features can follow different retention rules.
+
+NextThree does not itself use your task text to train a separate FoxForge Studio AI model.
+
+FoxForge Studio cannot recall an individual AI request after it has already been transmitted to Google.
+
+Google's independent processing is governed by Google's applicable terms, policies, and project configuration.
+
+---
+
+## 20) Information you should avoid sending
+
+AI requests can contain the task text you write and relevant progress from that task.
+
+Do not enter information that you do not want transmitted to the AI provider, such as:
+
+- passwords;
+- authentication secrets;
+- complete payment-card numbers; or
+- highly sensitive confidential information.
+
+AI suggestions can be inaccurate.
 
 ---
 
 # Firebase App Check
 
-## 17) App integrity verification
+## 21) App integrity verification
 
-NextThree uses Firebase App Check to help protect Firebase-connected AI requests against unauthorized clients.
+NextThree uses Firebase App Check to help protect Firebase-connected AI requests from unauthorized clients.
 
 Production builds use:
 
 - Apple App Attest when supported; or
-- Apple DeviceCheck as a fallback when App Attest is unavailable.
+- Apple DeviceCheck as a fallback on supported devices where App Attest is unavailable.
 
-These services may process technical information required to attest that a request comes from a legitimate app or supported device.
+These services may process technical app/device attestation information needed to determine whether a request originates from an authentic app or supported device.
 
-This can include attestation material and App Check tokens.
+This may include:
 
-Firebase currently states that App Check does not retain attestation material itself. App Check tokens are subject to Firebase's token and security-retention practices.
+- attestation material; and
+- App Check tokens.
 
-NextThree does not use App Check information to profile the content of your tasks.
+Firebase states that App Check itself does not retain attestation material.
 
----
+Attestation material sent to Apple is subject to Apple's applicable terms and policies.
 
-# Apple StoreKit and Unlimited
+App Check tokens are handled according to Firebase's applicable security and retention practices.
 
-## 18) Optional one-time purchase
-
-NextThree offers an optional product called Unlimited through Apple StoreKit.
-
-The current product is a **non-consumable one-time purchase**.
-
-It is **not a subscription**.
-
-The app may communicate with Apple's App Store services to:
-
-- load the available purchase product and price;
-- determine whether Unlimited has already been purchased;
-- receive transaction updates;
-- process a purchase;
-- verify the applicable entitlement; and
-- restore an existing purchase.
-
-Apple processes Apple Account and payment-related information needed to complete or restore purchases.
-
-NextThree does not receive your full payment-card details.
-
-The local free-plan balance and the Apple Unlimited entitlement are separate mechanisms.
+NextThree does not use these integrity signals to build a profile of the content of your tasks.
 
 ---
 
-## 19) Purchase restoration
+# Information NextThree does not request during normal use
 
-You may choose **Restore Purchases**.
+## 22) Protected device data
 
-NextThree then requests Apple to synchronize applicable App Store purchase information and checks whether the Unlimited entitlement is available for the current Apple Account.
+The current release does not request normal app access to:
 
-Purchase records are handled by Apple according to Apple's applicable policies.
-
----
-
-# Data NextThree does not request during normal use
-
-During normal use, the current release does not request access to:
-
-- your contacts;
+- contacts;
 - precise location;
 - approximate location;
 - camera;
 - photo library;
 - microphone;
-- Speech Recognition;
-- health data; or
-- advertising tracking permission.
+- Speech Recognition; or
+- health information.
 
-NextThree does not require a user profile or NextThree account.
-
-The current release does not use CloudKit to sync your task sessions.
+NextThree does not require a NextThree user profile or account.
 
 ---
 
-# Advertising, tracking, and analytics
+# Advertising, tracking, analytics, and cloud sync
 
-## 20) No advertising or tracking
+## 23) No advertising or advertising tracking
 
 NextThree does not display third-party advertising.
 
@@ -386,78 +425,108 @@ NextThree does not use your task history for cross-app or cross-website advertis
 
 ---
 
-## 21) Analytics
+## 24) No third-party analytics or crash SDK
 
-The current v8.6 release does not include Firebase Analytics, Firebase Crashlytics, or another third-party analytics/crash-reporting SDK in the app target.
+The current release does not include Firebase Analytics or Firebase Crashlytics in the app target.
 
-NextThree does not operate a remote analytics database containing your raw task text.
+The current release does not include another third-party analytics or crash-reporting SDK.
 
-Apple, Firebase, Google, or the App Store may independently process technical service information as part of providing their respective platforms and services.
+NextThree does not send raw task text to a FoxForge Studio analytics database.
+
+Firebase and Google may independently process technical service information required to operate Firebase AI Logic and App Check.
+
+---
+
+## 25) No NextThree account or cloud task database
+
+NextThree does not require a developer-hosted account.
+
+The current release does not use CloudKit to synchronize your task sessions.
+
+The current release does not use Firebase Storage, Firestore, or another developer-operated cloud database to store your saved NextThree task history.
+
+Your durable session history is stored locally by NextThree.
 
 ---
 
 # Local retention and deletion
 
-## 22) Saved sessions
+## 26) Saved sessions
 
-Saved sessions remain on your device until you delete them, delete the app, or they are otherwise removed through normal iOS storage behavior.
+Saved task sessions remain locally on your device until:
+
+- you delete the session;
+- you delete the app;
+- the data is otherwise removed through normal iOS behavior; or
+- a device backup/restore process changes the local app data.
 
 ---
 
-## 23) Deleting an individual session
+## 27) Deleting an individual session
 
 You can open **Recent** and delete a saved task session.
 
-Deleting a session removes NextThree's active local saved copy of that session.
+Deleting the session removes NextThree's active locally saved copy of that task and its saved progress.
 
-Deleting the local session does not:
+Deleting a local session does not:
 
-- retract information already transmitted to Gemini;
-- delete provider-side information independently retained by Google; or
-- alter App Store purchase records held by Apple.
-
----
-
-## 24) Local draft and preferences
-
-The current release does not provide a separate “delete all preferences” button.
-
-Locally stored preferences and draft information remain in the app's local storage until changed, cleared through app behavior, removed with the app, or affected by normal device backup and restore behavior.
+- retract information already sent to Gemini;
+- delete information independently retained by Google; or
+- delete copies that may exist in device backups outside NextThree's control.
 
 ---
 
-## 25) Deleting the app
+## 28) Drafts and preferences
 
-Deleting NextThree removes data stored in the app's local container from the device, subject to normal iOS backup and restore behavior.
+The task draft, appearance preference, haptic preference, and AI-permission choice are stored locally using application preferences.
+
+The current release does not provide one separate button that deletes every local preference at once.
+
+These local values can be changed through normal app behavior where controls are available and are removed with the app subject to normal iOS backup and restore behavior.
+
+---
+
+## 29) Legacy compatibility fields
+
+Older access-related fields can remain inside an existing local session document for backward compatibility.
+
+The current release does not use those fields to restrict access.
+
+Deleting the associated local session or deleting the app removes the applicable active local data, subject to normal device backup and restore behavior.
+
+---
+
+## 30) Deleting the app
+
+Deleting NextThree removes information stored in the app's active local container from the device, subject to normal iOS backup and restore behavior.
 
 Deleting the app does not:
 
-- retract prior Google AI requests;
-- remove information independently retained by Google;
-- remove App Store purchase history; or
-- revoke a previously purchased non-consumable entitlement from the applicable Apple Account.
-
-An eligible purchase may be restorable after reinstalling the app.
+- retract prior Gemini requests;
+- require Google to delete provider-side information already processed or retained under Google's policies; or
+- automatically delete copies retained in an external device backup.
 
 ---
 
-# Security
+# Local security
 
-## 26) Local security
+## 31) Session storage
 
-NextThree stores its session file in the app's private Application Support area.
+NextThree stores its durable session document in the app's private Application Support directory.
 
-On iOS, the app applies Apple's file-protection mechanism to the saved session file after it is written.
+The app writes the session document atomically to reduce the risk of incomplete writes.
 
-Local task sessions are not intentionally uploaded to a FoxForge Studio database.
+On iOS, NextThree applies Apple's file-protection mechanism to the saved session file after it is written.
+
+The current implementation uses file protection that keeps the file protected until the device has been unlocked after startup.
 
 ---
 
-## 27) AI request security
+## 32) AI request security
 
-Firebase App Check is used to help verify AI requests from authentic copies of NextThree.
+Firebase App Check is used to help verify Firebase-connected AI requests from authentic copies of NextThree.
 
-Network transmission to Google/Firebase is handled through the Firebase SDK and the security mechanisms provided by those services.
+Network communication with Firebase and Google is handled through the Firebase SDK and the security mechanisms provided by those services.
 
 No storage or transmission system can be guaranteed to be completely secure.
 
@@ -467,33 +536,72 @@ No storage or transmission system can be guaranteed to be completely secure.
 
 Support communications are optional and separate from normal NextThree use.
 
-NextThree does not automatically attach your task sessions or task history to a support message.
+NextThree does not automatically attach your locally saved task sessions or task history to a support email.
 
-If you email **simon.yam22@gmail.com**, FoxForge Studio receives the information you voluntarily provide, which may include:
+If you contact us at **simon.yam22@gmail.com**, FoxForge Studio receives the information you voluntarily provide.
+
+This may include:
 
 - your email address;
 - your name, if you include it;
-- the subject of your message;
-- message content;
-- message timestamps;
-- attachments you deliberately send; and
-- task or technical information you choose to describe.
+- your message subject;
+- message contents;
+- timestamps;
+- attachments you deliberately include; and
+- technical or task information you choose to describe.
 
-Support communications are used to respond to your request, troubleshoot reported issues, investigate bugs, maintain reasonable support history, prevent abuse, and meet applicable legal obligations.
+We use voluntary support communications to:
+
+- respond to your request;
+- troubleshoot an issue you report;
+- investigate bugs;
+- maintain reasonable support history;
+- prevent abuse; and
+- comply with applicable legal obligations.
 
 The **simon.yam22@gmail.com** mailbox is provided through **Gmail, operated by Google LLC**.
 
-Support messages may be retained while a support request is open and for a reasonable period afterward when needed for support, security, abuse prevention, or legal purposes.
+Google therefore processes information necessary to route, deliver, store, secure, and filter those messages according to Google's applicable policies.
 
-FoxForge Studio does not currently promise a fixed automatic deletion period for support communications.
+Google Privacy Policy:
 
-You may request deletion of support communications that you previously sent by emailing **simon.yam22@gmail.com** and providing enough information to identify the conversation.
+https://policies.google.com/privacy
 
-Where reasonably possible, the identified support communication will be deleted from active support records, subject to legal, security, fraud-prevention, backup, and provider-retention requirements.
+---
+
+## 33) Support-message retention
+
+Support emails may be retained while a support request is open and for a reasonable period afterward when needed for:
+
+- follow-up support;
+- troubleshooting;
+- security;
+- abuse prevention; or
+- legal obligations.
+
+FoxForge Studio does not currently promise one fixed automatic deletion period for support messages.
+
+Support messages may remain in Gmail according to Google's applicable retention, backup, security, and service practices.
+
+---
+
+## 34) Support-message deletion requests
+
+You may request deletion of a support conversation that you previously sent to FoxForge Studio by emailing:
+
+**simon.yam22@gmail.com**
+
+Please provide enough information to identify the applicable conversation.
+
+Where reasonably possible, we will delete the identified communication from active support records, subject to information that must be retained for legal, security, fraud-prevention, backup, or provider-related reasons.
+
+Deleting a support email does not affect your locally stored NextThree task data.
 
 ---
 
 # Privacy-policy hosting
+
+## 35) GitHub Pages
 
 This Privacy Policy is hosted using **GitHub Pages, operated by GitHub, Inc.**
 
@@ -501,19 +609,23 @@ Visiting this privacy-policy webpage is separate from using the NextThree app.
 
 GitHub states that GitHub Pages logs visitors' IP addresses for security purposes.
 
-NextThree does not send your saved task sessions, draft, progress, or free-plan balance to GitHub Pages.
+NextThree does not send your locally saved task sessions, drafts, progress, or preferences to GitHub Pages.
+
+GitHub Privacy Statement:
+
+https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
 
 ---
 
-# Same or equal protection
+# Third-party protection
 
 Google/Firebase process information for the optional AI and app-integrity functionality described above.
 
-Apple processes information required to provide StoreKit purchasing, App Attest, DeviceCheck, and the App Store.
+Apple may process app/device attestation information through App Attest or DeviceCheck.
 
-Gmail, operated by Google LLC, processes information that you voluntarily send to FoxForge Studio support.
+Gmail processes information that you voluntarily send in support communications.
 
-Any third party that processes user data for NextThree or NextThree support **provides the same or equal protection of user data** as stated in this policy and as required by Apple's App Review Guidelines.
+Any third party with whom NextThree shares user data will provide the **same or equal protection of user data** as stated in this Privacy Policy and as required by Apple's App Review Guidelines.
 
 ---
 
@@ -521,23 +633,25 @@ Any third party that processes user data for NextThree or NextThree support **pr
 
 You can:
 
-- use the on-device starter instead of Google AI;
+- use the on-device starter without Google AI;
 - decline AI permission;
+- enable AI permission;
 - withdraw AI permission in Settings;
 - grant AI permission again later;
-- edit AI-generated actions;
+- edit eligible actions manually;
 - skip actions;
 - undo completion;
-- choose whether to accept an AI revision;
+- choose whether to request an AI revision;
+- accept or reject an AI revision preview;
 - pause and resume saved sessions;
-- delete individual task sessions from Recent;
-- choose whether to purchase Unlimited;
-- restore a previous App Store purchase; and
-- delete the app to remove data from the active local app container.
+- delete individual task sessions from Recent; and
+- delete the app to remove information from the active local app container.
 
-Withdrawing AI permission affects future requests only. It does not recall information already sent to Google.
+Withdrawing AI permission stops future NextThree AI requests until permission is granted again.
 
-Deleting a local session affects NextThree's local copy only. It does not retract earlier AI requests.
+It does not recall information already sent to Google.
+
+Deleting a local session removes NextThree's local active copy but does not retract earlier Gemini requests.
 
 ---
 
@@ -545,7 +659,7 @@ Deleting a local session affects NextThree's local copy only. It does not retrac
 
 NextThree is not directed to children under 13.
 
-We do not knowingly collect personal information from children under 13 through a FoxForge Studio user-account service because NextThree does not operate such an account system.
+NextThree does not operate a FoxForge Studio user-account system through which children provide profile information.
 
 ---
 
@@ -559,8 +673,8 @@ The **Last updated** date above reflects the latest version.
 
 # Contact
 
-For privacy questions regarding NextThree, contact:
+For questions or privacy requests regarding NextThree, contact:
 
 **FoxForge Studio**
 
-**Email:** simon.yam22@gmail.com
+**Email:** [simon.yam22@gmail.com](mailto:simon.yam22@gmail.com)
