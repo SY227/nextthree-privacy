@@ -14,7 +14,7 @@ This Privacy Policy explains what information NextThree processes, where it is s
 
 - NextThree does not require an account or login.
 - The current release is free to use.
-- The current release has no active in-app purchase, subscription, paywall, or usage limit.
+- The current release has no active in-app purchase, subscription, or paywall. There is **no app-imposed lifetime task limit; AI features remain subject to service availability and provider limits.**
 - Your saved tasks, actions, progress, edits, timers, drafts, and preferences are stored locally on your device.
 - You can review and delete individual saved sessions in Recent.
 - Google AI is optional.
@@ -147,9 +147,11 @@ The current app does not create an active:
 - paid entitlement;
 - subscription;
 - paywall; or
-- lifetime task limit.
+- app-imposed lifetime task limit.
 
-Previous local compatibility fields may remain in existing saved files, but they do not restrict current access.
+Previous local compatibility fields may remain in existing saved files, but they do not impose an app-level lifetime task limit.
+
+AI-powered features still depend on network connectivity, Firebase/Google service availability, provider capacity, applicable provider quotas or limits, and other technical service conditions outside NextThree's local access rules.
 
 ---
 
@@ -486,13 +488,19 @@ These local values can be changed through normal app behavior where controls are
 
 ---
 
-## 29) Legacy compatibility fields
+## 29) Legacy compatibility and historical ledger fields
 
-Older access-related fields can remain inside an existing local session document for backward compatibility.
+Older access-related or historical ledger fields may remain in local app data for backward compatibility.
 
-The current release does not use those fields to restrict access.
+The current release does not use those fields to impose an app-level lifetime task limit.
 
-Deleting the associated local session or deleting the app removes the applicable active local data, subject to normal device backup and restore behavior.
+Deleting an individual saved session removes that session's task content and saved progress from NextThree's active session history.
+
+However, historical compatibility or ledger fields that are stored separately from that individual session may remain locally after the session is deleted.
+
+Those remaining historical fields do not contain the deleted session's active task content and are not used to restrict current access.
+
+Deleting the NextThree app removes these remaining active local compatibility and ledger fields from the app container, subject to normal iOS backup and restore behavior.
 
 ---
 
