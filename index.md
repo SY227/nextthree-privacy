@@ -469,7 +469,7 @@ Support communications are optional and separate from normal NextThree use.
 
 NextThree does not automatically attach your task sessions or task history to a support message.
 
-If you email **support@foxforgestudio.ai**, FoxForge Studio receives the information you voluntarily provide, which may include:
+If you email **simon.yam22@gmail.com**, FoxForge Studio receives the information you voluntarily provide, which may include:
 
 - your email address;
 - your name, if you include it;
@@ -481,13 +481,13 @@ If you email **support@foxforgestudio.ai**, FoxForge Studio receives the informa
 
 Support communications are used to respond to your request, troubleshoot reported issues, investigate bugs, maintain reasonable support history, prevent abuse, and meet applicable legal obligations.
 
-The **support@foxforgestudio.ai** mailbox is hosted through **Google Workspace / Gmail, provided by Google LLC**.
+The **simon.yam22@gmail.com** mailbox is provided through **Gmail, operated by Google LLC**.
 
 Support messages may be retained while a support request is open and for a reasonable period afterward when needed for support, security, abuse prevention, or legal purposes.
 
 FoxForge Studio does not currently promise a fixed automatic deletion period for support communications.
 
-You may request deletion of support communications that you previously sent by emailing **support@foxforgestudio.ai** and providing enough information to identify the conversation.
+You may request deletion of support communications that you previously sent by emailing **simon.yam22@gmail.com** and providing enough information to identify the conversation.
 
 Where reasonably possible, the identified support communication will be deleted from active support records, subject to legal, security, fraud-prevention, backup, and provider-retention requirements.
 
@@ -511,7 +511,7 @@ Google/Firebase process information for the optional AI and app-integrity functi
 
 Apple processes information required to provide StoreKit purchasing, App Attest, DeviceCheck, and the App Store.
 
-Google Workspace / Gmail processes information that you voluntarily send to FoxForge Studio support.
+Gmail, operated by Google LLC, processes information that you voluntarily send to FoxForge Studio support.
 
 Any third party that processes user data for NextThree or NextThree support **provides the same or equal protection of user data** as stated in this policy and as required by Apple's App Review Guidelines.
 
@@ -563,4 +563,4 @@ For privacy questions regarding NextThree, contact:
 
 **FoxForge Studio**
 
-**Email:** support@foxforgestudio.ai
+**Email:** simon.yam22@gmail.com
